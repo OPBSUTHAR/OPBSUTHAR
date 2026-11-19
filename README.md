@@ -4,14 +4,15 @@
 
 <div align="center">
   <a href="https://my-byte.vercel.app"><img src="https://img.shields.io/badge/Portfolio-my--byte.vercel.app-A3E635?style=for-the-badge&amp;logo=vercel&amp;logoColor=black" alt="Portfolio" /></a>
+  <a href="https://github.com/sponsors/OPBSUTHAR"><img src="https://img.shields.io/badge/Sponsor-❤-EA4AAA?style=for-the-badge&amp;logo=github-sponsors&amp;logoColor=white" alt="Sponsor OPBSUTHAR on GitHub" /></a>
   <a href="mailto:omprakashsuhar@gmail.com"><img src="https://img.shields.io/badge/Email-omprakashsuhar%40gmail.com-22D3EE?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   <a href="https://x.com/omprakashrj155"><img src="https://img.shields.io/badge/X-@omprakashrj155-0B1220?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/omprakash7.suthar"><img src="https://img.shields.io/badge/Instagram-@omprakash7.suthar-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Public_repos-48-22D3EE?style=flat-square&amp;labelColor=0B1220" alt="48 public repositories" />
-  <img src="https://img.shields.io/badge/Live_demos-11-A3E635?style=flat-square&amp;labelColor=0B1220" alt="11 live demos" />
+  <img src="https://img.shields.io/badge/Public_repos-51-22D3EE?style=flat-square&amp;labelColor=0B1220" alt="51 public repositories" />
+  <img src="https://img.shields.io/badge/Live_demos-12-A3E635?style=flat-square&amp;labelColor=0B1220" alt="12 live demos" />
   <img src="https://img.shields.io/github/followers/OPBSUTHAR?label=Followers&amp;style=flat-square&amp;color=A3E635&amp;labelColor=0B1220" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=OPBSUTHAR&amp;label=Profile%20views&amp;style=flat-square&amp;color=22D3EE" alt="Profile views" />
 </div>
@@ -132,6 +133,18 @@ My work sits at the intersection of **agentic AI, full-stack product engineering
 </tr>
 </table>
 
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center"><a href="https://reachpilot-ai.vercel.app">ReachPilot AI ↗</a></h3>
+<p align="center"><strong>Calm AI influencer research, outreach and reply studio.</strong></p>
+<p align="center">An AI-assisted workspace for influencer discovery, outreach drafting and reply management — built with Next.js and TypeScript, shipped on Vercel.</p>
+<p align="center"><code>TypeScript</code> <code>Next.js</code> <code>AI</code></p>
+<p align="center"><a href="https://reachpilot-ai.vercel.app">Live demo</a> · <a href="https://github.com/OPBSUTHAR/reachpilot-ai">Source</a></p>
+
+</td>
+</tr>
+
 <p align="center"><sub>Also live: <a href="https://opbsuthar.github.io/BharatVista-Nexus/">BharatVista Nexus</a> — an open-data map in pure C + SQLite · <a href="https://opbsuthar.github.io/login-template/">Login Template</a> — my first Git project, still standing.</sub></p>
 
 ---
@@ -202,7 +215,7 @@ The working inventory — languages I write, skills I build with them, and the t
 ## Currently
 
 - **Building:** agentic systems with explicit approval gates and measurable failure modes.
-- **Shipping:** [Omnia](https://github.com/OPBSUTHAR/orbisnova) — one local-first app for every device, an [autonomous annotator](https://github.com/OPBSUTHAR/autonomous-data-annotator) for any file type, and [Pramaan](https://github.com/OPBSUTHAR/pramaan) — an offline UPI scam shield for India (live at https://pramaan-five.vercel.app).
+- **Shipping:** [Omnia](https://github.com/OPBSUTHAR/orbisnova) — one local-first app for every device, an [autonomous annotator](https://github.com/OPBSUTHAR/autonomous-data-annotator) for any file type, [Pramaan](https://github.com/OPBSUTHAR/pramaan) — an offline UPI scam shield for India (live at https://pramaan-five.vercel.app), and [ReachPilot AI](https://github.com/OPBSUTHAR/reachpilot-ai) — an AI influencer research & outreach studio (live at https://reachpilot-ai.vercel.app).
 - **Exploring:** AI for Indian satellites through [Satora](https://github.com/OPBSUTHAR/Satora) / Agnirva NEAT 5.0.
 - **Sharpening:** evaluation harnesses, observability, model routing and retrieval quality.
 - **Open to:** AI/platform engineering roles and collaborations where reliability matters.
@@ -232,6 +245,9 @@ The working inventory — languages I write, skills I build with them, and the t
 - [Sarathi LL Face Simulator](https://github.com/OPBSUTHAR/sarathi-ll-face-simulator) — OpenCV face-authentication simulator with live oval guide and match scoring. `Python · OpenCV`
 - [Aviation NLP Project](https://github.com/OPBSUTHAR/Aviation_NLP_Project) — reference fork behind the AeroGrid safety NLP work. `Python · Fork`
 - [CrimeIntel AI](https://github.com/OPBSUTHAR/crimeintel-ai) — earlier reference fork for the CrimeIntel platform. `Python · Fork`
+- [ReachPilot AI](https://github.com/OPBSUTHAR/reachpilot-ai) — calm AI influencer research, outreach and reply studio. `TypeScript · Next.js` · [Live](https://reachpilot-ai.vercel.app)
+- [AirScout](https://github.com/OPBSUTHAR/airescout) — clean-air routing for Indian cities, comparing routes by AQI exposure. `TypeScript · Next.js`
+- [Responsa](https://github.com/OPBSUTHAR/responsa) — AI-powered email management dashboard prototype for personal assistants. `TypeScript`
 
 ### Full-stack products & interfaces
 
@@ -283,6 +299,7 @@ I’m open to **AI/platform engineering roles**, **agentic product collaboration
 <div align="center">
   <a href="mailto:omprakashsuhar@gmail.com"><img src="https://img.shields.io/badge/Start_a_conversation-omprakashsuhar%40gmail.com-22D3EE?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Omprakash" /></a>
   <a href="https://github.com/OPBSUTHAR"><img src="https://img.shields.io/badge/Follow-@OPBSUTHAR-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow OPBSUTHAR on GitHub" /></a>
+  <a href="https://github.com/sponsors/OPBSUTHAR"><img src="https://img.shields.io/badge/Sponsor-❤-EA4AAA?style=for-the-badge&amp;logo=github-sponsors&amp;logoColor=white" alt="Sponsor OPBSUTHAR on GitHub" /></a>
 </div>
 
 <div align="center">
