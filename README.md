@@ -11,7 +11,7 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Public_repos-51-22D3EE?style=flat-square&amp;labelColor=0B1220" alt="51 public repositories" />
+  <img src="https://img.shields.io/badge/Public_repos-53-22D3EE?style=flat-square&amp;labelColor=0B1220" alt="53 public repositories" />
   <img src="https://img.shields.io/badge/Live_demos-12-A3E635?style=flat-square&amp;labelColor=0B1220" alt="12 live demos" />
   <img src="https://img.shields.io/github/followers/OPBSUTHAR?label=Followers&amp;style=flat-square&amp;color=A3E635&amp;labelColor=0B1220" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=OPBSUTHAR&amp;label=Profile%20views&amp;style=flat-square&amp;color=22D3EE" alt="Profile views" />
@@ -288,7 +288,22 @@ The working inventory — languages I write, skills I build with them, and the t
 - [Login Template](https://github.com/OPBSUTHAR/login-template) — my first Git project, still deployed. `HTML`
 - [OPBSUTHAR](https://github.com/OPBSUTHAR/OPBSUTHAR) — this profile’s config and README. `Markdown · SVG`
 
+### Learning & notes
+
+- [Engineering Notes](https://github.com/OPBSUTHAR/engineering-notes) — practical notes on Git, Python, SQL, APIs, testing and developer tooling. `Markdown · Notes`
+
 </details>
+
+## GitHub achievements
+
+<p align="center">
+  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" width="64" />
+  <img src="https://github.githubassets.com/assets/galaxy-brain-default-847262c21056.png" alt="Galaxy Brain" width="64" />
+  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" width="64" />
+  <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO" width="64" />
+</p>
+
+<p align="center"><sub>Pull Shark · Galaxy Brain · Quickdraw · YOLO — 20 merged PRs and counting.</sub></p>
 
 ---
 
